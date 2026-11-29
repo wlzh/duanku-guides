@@ -1,6 +1,6 @@
 # AI
 
-本专题收录 90 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 91 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
 - [5分钟搭建0成本完全免费VPN节点-手把手喂饭级教程](../articles/5-0-free-vpn-tutorial.md)：因为是cloudflare的ip，如果一些对家庭宽带IP、纯净IP等有要求的，比如Claude、ChatGPT等软件，需要落地的，可以看评论区的链接开通，如果不会链式代理、落地IP配置等，可以看往期教程，或者访问博客链接 5分钟搭建0成本完全免费的VPN节点，手把手喂饭级教程
@@ -10,6 +10,7 @@
 - [AI Agents免费学习8个宝藏级资源🚀，不学你就OUT了！](../articles/ai-agent-study.md)：还在苦苦寻找AI Agents的学习资料？别找啦！这篇博客为你精选了8个免费又优质的学习资源，从Google白皮书到MIT专业著作，再到Hugging Face实战课程，应有尽有，助你快速掌握AI Agents的核心技能，弯道超车，就在今天！
 - [论文去AI味神器！baibaiAIGC开源工具完整教程｜多轮降AIGC痕迹 支持docx和txt](../articles/ai-baibaiaigc-tools-aigc-docx-txt-tutorial.md)：介绍 baibaiAIGC 开源工具的安装、API 配置、模型选择、docx 与 txt 处理流程，并说明多轮改写、切块校验和常见报错排查。
 - [2026最新AI名词全解读｜小白也能秒懂的AI世界入门指南](../articles/ai-beginner-guide.md)：🔗 配套图文教程详见博客 AI入门 AI名词解释 ChatGPT Claude Gemini 大模型 Token Agent 2026最新
+- [AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透](../articles/ai-desktop-20-tools-compare-computer-use.md)：Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。
 - [真香！AI订阅、支付卡，Bybit Card 国内身份证秒开，0开卡费，USDT 支付宝/微信随便刷](../articles/ai-payment-card-bybit-0-usdt.md)：中国身份证就能秒开虚拟卡 + 实体卡，支付宝、微信、Apple Pay 随便绑，日常买咖啡、付房租都能直接刷 [USDT]
 - [零基础用AI写浏览器自动化！手把手教你做注册机](../articles/ai-register.md)：面向零代码基础读者演示如何借助 AI 编写浏览器自动化注册脚本，包含需求拆解、元素定位、运行调试和失败处理方法。
 - [AI 歌舞与漫剧发布前先过一遍：肖像、歌曲与平台规则的避坑清单](../articles/ai-video-copyright-portrait-checklist.md)：AI 歌舞 MV 与漫剧发布前，按肖像授权、歌曲版权与平台规则三条线自查：没有授权就不要用真实名人形象与热门歌曲做商业发布，优先原创角色与已授权音乐。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-11-20T14:44:43.000Z",
+  "sourceUpdatedAt": "2026-11-28T20:33:12.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 252,
+  "count": 254,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -150,8 +150,9 @@
       "blogUrl": "https://869hr.uk/series/ai-products-and-technology/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/ai-products-and-technology.md",
       "resourceUrl": "https://doc.869hr.uk/AIknowledge/",
-      "itemCount": 52,
+      "itemCount": 53,
       "videoIds": [
+        "XrhKvYiN_j4",
         "8RC4K0NQZaA",
         "qIzO8KdOKTU",
         "tCf_fIjdn9U",
@@ -878,6 +879,33 @@
       "blogUrl": "https://869hr.uk/2026/tech/ai-beginner-guide/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/ai-beginner-guide.md",
       "videoUrl": "https://www.youtube.com/watch?v=4VV9VT_xKr0"
+    },
+    {
+      "id": "ai-desktop-20-tools-compare-computer-use",
+      "title": "AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透",
+      "description": "Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "AI自动化",
+        "browser use",
+        "computer use",
+        "浏览器自动化",
+        "AI Agent"
+      ],
+      "topics": [
+        "tech",
+        "ai"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYinOdd8WbQ_gbuSVMNgBLlI"
+      ],
+      "publishedAt": "2026-11-28T20:33:12.000Z",
+      "updatedAt": "2026-11-28T20:33:12.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/ai-desktop-20-tools-compare-computer-use/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/ai-desktop-20-tools-compare-computer-use.md",
+      "videoUrl": "https://www.youtube.com/watch?v=XrhKvYiN_j4"
     },
     {
       "id": "ai-payment-card-bybit-0-usdt",
@@ -4088,6 +4116,30 @@
       "blogUrl": "https://869hr.uk/2026/tech/iphone-esim-xesim-card-tutorial/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/iphone-esim-xesim-card-tutorial.md",
       "videoUrl": "https://www.youtube.com/watch?v=Mhd2KR8Ydo4"
+    },
+    {
+      "id": "iphone-free-tools-3-7-5-open-minis",
+      "title": "iPhone 免费签名工具卷疯了：3 个坑位、7 天限制，5 款工具怎么选含 Open Minis 下架预警",
+      "description": "BariStore 寄居 Open Minis 的零占位机制 装法 BariStore 要求 iOS 27 或更新的系统,也就是今年 9 月才推送的新版本;需要从 App Store 装好 Open Minis 和 LocalDevVPN 两款免费应用,再用一个免费 Apple ID 和 Wi-Fi。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "iOS签名",
+        "免费签名",
+        "侧载",
+        "sideload",
+        "AltStore"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [],
+      "publishedAt": "2026-11-28T20:26:32.000Z",
+      "updatedAt": "2026-11-28T20:26:32.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/iphone-free-tools-3-7-5-open-minis/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/iphone-free-tools-3-7-5-open-minis.md",
+      "videoUrl": "https://www.youtube.com/watch?v=hlTgm83t4F4"
     },
     {
       "id": "itin-apply-card-capital-one-paypal-wise-tutorial",

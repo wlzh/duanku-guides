@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 172 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 174 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -17,6 +17,7 @@
 - [AdsPower 指纹浏览器自动化实战：Local API+MCP+CLI 告别环境配置重复劳动，多账号隔离｜账号星球 AccountBoy 批量账号一站解决](../articles/adspower-local-api-mcp-cli-config-accountboy.md)：AdsPower Local API 提供了比较完整的环境管理接口，可以通过代码批量完成：创建、修改、删除、查询浏览器环境；启动、关闭和检查环境运行状态；配置浏览器指纹、User-Agent、代理 IP 等参数；创建和管理环境分组，调整环境归属；批量读取环境信息，维护已有配置。
 - [论文去AI味神器！baibaiAIGC开源工具完整教程｜多轮降AIGC痕迹 支持docx和txt](../articles/ai-baibaiaigc-tools-aigc-docx-txt-tutorial.md)：介绍 baibaiAIGC 开源工具的安装、API 配置、模型选择、docx 与 txt 处理流程，并说明多轮改写、切块校验和常见报错排查。
 - [2026最新AI名词全解读｜小白也能秒懂的AI世界入门指南](../articles/ai-beginner-guide.md)：🔗 配套图文教程详见博客 AI入门 AI名词解释 ChatGPT Claude Gemini 大模型 Token Agent 2026最新
+- [AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透](../articles/ai-desktop-20-tools-compare-computer-use.md)：Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。
 - [真香！AI订阅、支付卡，Bybit Card 国内身份证秒开，0开卡费，USDT 支付宝/微信随便刷](../articles/ai-payment-card-bybit-0-usdt.md)：中国身份证就能秒开虚拟卡 + 实体卡，支付宝、微信、Apple Pay 随便绑，日常买咖啡、付房租都能直接刷 [USDT]
 - [零基础用AI写浏览器自动化！手把手教你做注册机](../articles/ai-register.md)：面向零代码基础读者演示如何借助 AI 编写浏览器自动化注册脚本，包含需求拆解、元素定位、运行调试和失败处理方法。
 - [AI 歌舞与漫剧发布前先过一遍：肖像、歌曲与平台规则的避坑清单](../articles/ai-video-copyright-portrait-checklist.md)：AI 歌舞 MV 与漫剧发布前，按肖像授权、歌曲版权与平台规则三条线自查：没有授权就不要用真实名人形象与热门歌曲做商业发布，优先原创角色与已授权音乐。
@@ -106,6 +107,7 @@
 - [推荐几个折腾常用的检查IP各种属性的网站，包括检测住宅IP、检查延迟、路由信息、伪装检测等](../articles/ip-check-dns.md)：推荐常用的IP检查工具网站，支持检测住宅IP、延迟、路由信息、伪装、风险值等多种属性，帮助您全面分析IP情况。
 - [机场前置+落地家宽住宅IP链式代理搭建教程｜Clash Verge与V2rayN配置指南](../articles/ip-clash-verge-v2rayn-config-guide-tutorial.md)：实测对比：V2rayN比Clash Verge Rev更稳定 前置节点负责提供稳定低延迟的国际出口通道，落地节点负责提供原生干净的最终出口IP
 - [国行iPhone秒变eSIM！Xesim卡手把手喂饭教程，出国留学旅行必备](../articles/iphone-esim-xesim-card-tutorial.md)：介绍国行 iPhone 使用 Xesim 实体载体管理 eSIM 的准备条件、写卡、套餐下载和切换流程，并说明兼容机型与出行使用限制。
+- [iPhone 免费签名工具卷疯了：3 个坑位、7 天限制，5 款工具怎么选含 Open Minis 下架预警](../articles/iphone-free-tools-3-7-5-open-minis.md)：BariStore 寄居 Open Minis 的零占位机制 装法 BariStore 要求 iOS 27 或更新的系统,也就是今年 9 月才推送的新版本;需要从 App Store 装好 Open Minis 和 LocalDevVPN 两款免费应用,再用一个免费 Apple ID 和 Wi-Fi。
 - [ITIN申请美国信用卡！Capital One 免年费卡手把手教程，PayPal还款Wise全流程](../articles/itin-apply-card-capital-one-paypal-wise-tutorial.md)：「成为美国云居民」系列第六期：用 ITIN 申请 Capital One 免年费信用卡，手把手覆盖预申请、正式申请、电话开卡、PayPal 绑定 Wise 还款全流程
 - [剪映破解绿色版：全面解析与使用指南 | 技术教程](../articles/jianying.md)：详细介绍剪映破解绿色版的功能、使用方法及注意事项，帮助用户安全合法地使用软件，包含下载链接、安装步骤和详细教程。
 - [KiteSim免实名实体手机号教程：美国/加拿大/英国号码+接码+保号+eSIM流量一站式开通](../articles/kitesim-mobile-esim-tutorial.md)：KiteSim免实名实体手机号完整教程：无需KYC实名认证，一键开通美国、加拿大、英国独享实体号码，号码干净不触发风控，支持长期续费保号、随时接收短信验证码，注册海外服务更安全
