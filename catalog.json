@@ -102,8 +102,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 18,
+      "itemCount": 19,
       "videoIds": [
+        "hlTgm83t4F4",
         "sNyanTFLSPo",
         "DnOKC9uBw00",
         "1e8gXx3c56w",
@@ -4134,7 +4135,9 @@
       "topics": [
         "tech"
       ],
-      "playlistIds": [],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
       "publishedAt": "2026-11-28T20:26:32.000Z",
       "updatedAt": "2026-11-28T20:26:32.000Z",
       "blogUrl": "https://869hr.uk/2026/tech/iphone-free-tools-3-7-5-open-minis/",

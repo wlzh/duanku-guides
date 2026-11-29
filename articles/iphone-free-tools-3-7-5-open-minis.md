@@ -12,6 +12,7 @@ BariStore 寄居 Open Minis 的零占位机制 装法 BariStore 要求 iOS 27 �
 - 专题：技术
 - 关键词：iOS签名、免费签名、侧载、sideload、AltStore
 - 视频：https://www.youtube.com/watch?v=hlTgm83t4F4
+- 系列：[基础软件与效率工具](../series/software-and-tools.md)
 
 ## 正文
 
