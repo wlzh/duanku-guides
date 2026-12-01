@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-11-28T20:33:12.000Z",
+  "sourceUpdatedAt": "2026-12-01T09:20:31.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 254,
+  "count": 255,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -217,8 +217,9 @@
       "blogUrl": "https://869hr.uk/series/overseas-mobile/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/overseas-mobile.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 30,
+      "itemCount": 31,
       "videoIds": [
+        "-0aL-l7tNxE",
         "UhLFTw38StU",
         "JQPfi9BSFy8",
         "JEEMcR1TpbA",
@@ -596,6 +597,32 @@
       "blogUrl": "https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/2026freedomaincard-10-cloudflare.md",
       "videoUrl": "https://www.youtube.com/watch?v=Q8LXHshuW5M"
+    },
+    {
+      "id": "3-card-a1-esim-450-tutorial",
+      "title": "3欧开卡返3欧话费！克罗地亚A1 eSIM保姆教程：零月租免实名，大陆激活，保号450天",
+      "description": "克罗地亚A1 eSIM保姆教程：3欧开卡返3欧话费，零月租保号450天 本期重点 这期讲一张最近被两位博主先后验证过的海外卡，克罗地亚 A1 的 eSIM。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "克罗地亚esim",
+        "欧洲手机号",
+        "海外手机号",
+        "eSIM教程",
+        "保号卡"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYjukvk0xcEupXpgNaObcY-G"
+      ],
+      "publishedAt": "2026-12-01T09:20:31.000Z",
+      "updatedAt": "2026-12-01T09:20:31.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/3-card-a1-esim-450-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/3-card-a1-esim-450-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=-0aL-l7tNxE"
     },
     {
       "id": "3-neverless-register-0-20usd-tutorial",

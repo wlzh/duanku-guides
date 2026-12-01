@@ -11,7 +11,7 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：254 篇
+- 当前收录：255 篇
 
 ## 专题导航
 
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：174 篇
+- [技术](topics/tech.md)：175 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -36,13 +36,14 @@
 - [基础软件与效率工具](series/software-and-tools.md)：19 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：53 个视频
-- [出海手机号](series/overseas-mobile.md)：30 个视频
+- [出海手机号](series/overseas-mobile.md)：31 个视频
 - [出海网络搭建](series/overseas-network.md)：28 个视频
 - [出海 VPS](series/vps.md)：16 个视频
 - [出海支付、银行卡与金融](series/global-payments-and-finance.md)：31 个视频
 
 ## 最近更新
 
+- [3欧开卡返3欧话费！克罗地亚A1 eSIM保姆教程：零月租免实名，大陆激活，保号450天](articles/3-card-a1-esim-450-tutorial.md)：克罗地亚A1 eSIM保姆教程：3欧开卡返3欧话费，零月租保号450天 本期重点 这期讲一张最近被两位博主先后验证过的海外卡，克罗地亚 A1 的 eSIM。
 - [AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透](articles/ai-desktop-20-tools-compare-computer-use.md)：Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。
 - [iPhone 免费签名工具卷疯了：3 个坑位、7 天限制，5 款工具怎么选含 Open Minis 下架预警](articles/iphone-free-tools-3-7-5-open-minis.md)：BariStore 寄居 Open Minis 的零占位机制 装法 BariStore 要求 iOS 27 或更新的系统,也就是今年 9 月才推送的新版本;需要从 App Store 装好 Open Minis 和 LocalDevVPN 两款免费应用,再用一个免费 Apple ID 和 Wi-Fi。
 - [免费！中国电信送4核8G云电脑：免绑卡免实名申请+防休眠保活设置，限时领取](articles/free-4-8g-desktop-card-apply-setup.md)：中国电信直接送一台 4 核 8G 的云电脑，免绑卡免实名申请及防休眠保活设置，限时开放领取，抓紧冲 看配置 先看配置，如图 云电脑显示运行中，磁盘约 140GB，权益页面还写着 「免费权益，长期有效」。
@@ -72,7 +73,6 @@
 - [免公司开通Stripe香港个人账户：从注册、激活到KYC验证实操全流程](articles/stripe-register-kyc.md)：海外生活、留学、开户必备身份证明 其他，按实操流程，把 Stripe 香港个人账户从注册、KYC、绑香港银行卡，到通过身份审核的过程捋一遍 但如果你后面真要接到产品里，我建议提前准备好这些。
 - [大坝的资源收集站使用指南：搜索、分类与实战教程入口](articles/doc.869hr.uk.md)：大坝的资源收集站使用指南：介绍 100T+ 资源目录、关键词搜索、平台筛选、月份归档和实战教程入口，并说明本站与资源站的运营关系及使用边界。
 - [小白买 VPS 别只看低价：大坝 VPS 优惠大超市选购指南](articles/vps-deals-supermarket-guide.md)：面向新手的 VPS 选购指南：解释 CPU、内存、硬盘、带宽、机房和线路，演示如何用大坝 VPS 优惠大超市筛预算、查续费与库存证据。
-- [无需KYC，1U开美国虚拟卡！Claude/GPT订阅+广告投放，5个卡段保姆级教程](articles/kyc-1u-virtual-card-claude-gpt-5-step-by-tutorial.md)：美国AI电商卡 卡段：532113｜Mastercard｜美国 这张卡的网站链接： 这张同样支持 ChatGPT、Claude、OpenAI、Gemini 等 AI 场景，也支持微信、支付宝、Apple Pay 和 Google Pay。
 
 ## 使用说明
 
