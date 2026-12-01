@@ -32,7 +32,9 @@ DNSHE免费域名注册教程，ccwu.cc后缀初始10年有效期可无限续期
 
 最近我实际测试了 DNSHE 免费域名服务，并一次性注册了四个可选后缀并且都是免费的，最多可以提供无五个域名的注册与使用：
 
-![DNSHE免费域名注册成功截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-e082790d4b25ed05bb755bcfd131f9f0.png)
+![DNSHE免费域名注册成功截图](https://869hr.uk/images/dnshe-domain/image-5-1024x129.png)
+
+本篇步骤配图来源：[科技老王的 DNSHE 注册与 Cloudflare 托管图解](https://kejilaowang.com/dnshe-free-domain-cloudflare-ccwu/)。
 
 `kjlw.ccwu.cc`
 `kjlw.bbroott.com`
@@ -47,11 +49,11 @@ DNSHE免费域名注册教程，ccwu.cc后缀初始10年有效期可无限续期
 到期时间：2036-05-04 23:56
 剩余时间：3653 天
 
-![域名到期时间截图](/Users/m/Library/Application Support/typora-user-images/image-20260510120705130.png)
+![域名到期时间截图](https://869hr.uk/images/dnshe-domain/image-1024x507.webp)
 
 也就是说，`ccwu.cc` 这个后缀注册后直接获得约 10 年有效期，虽然可以省去了每年手动续期的麻烦，非常适合作为长期备用域名，并且域名到期前 **180 天**开启"免费续期"按钮，登录后台点击按钮会成功续期达到永久使用的目的。
 
-![续期按钮截图](/Users/m/Library/Application Support/typora-user-images/image-20260510120802310.png)
+![续期按钮截图](https://869hr.uk/images/dnshe-domain/image-1024x360.webp)
 
 ---
 
@@ -59,7 +61,7 @@ DNSHE免费域名注册教程，ccwu.cc后缀初始10年有效期可无限续期
 
 DNSHE 是一个提供免费域名注册与 DNS 服务的平台。官网介绍其定位是为开发者、学生和开源爱好者提供简单、快速、免费的域名服务。
 
-![DNSHE官网截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-3a89f54f860b7329e1e331847f528242.png)
+![DNSHE官网截图](https://869hr.uk/images/dnshe-domain/image-7-1024x549.webp)
 
 从实际使用来看，DNSHE 更适合用作"免费二级域名/子域名注册服务"。它并不等同于自己单独注册一个完全独立的 `.com` 顶级域名，但对于测试、学习和临时项目已经足够使用。
 
@@ -139,7 +141,7 @@ DNSHE 是一个提供免费域名注册与 DNS 服务的平台。官网介绍其
 
 进入网站后，注册账号并登录后台。
 
-![DNSHE后台截图](/Users/m/Library/Application Support/typora-user-images/image-20260510121021652.png)
+![DNSHE后台截图](https://869hr.uk/images/dnshe-domain/image-1-1024x447.webp)
 
 DNSHE 后台提供免费域名注册、域名管理、DNS 解析、DNS 服务器设置等功能。官方页面也显示其提供 Free Domains 相关服务我们其实可以直接解析使用，我为了使用方便我一一般都是托管到Cloudflare里统一管理。
 
@@ -154,7 +156,7 @@ DNSHE 后台提供免费域名注册、域名管理、DNS 解析、DNS 服务器
 `ccwu.cc`
 `bbroott.com`
 
-![免费域名注册页面截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-9f1afed4a1b465c7b4f95c06a503b5e0.jpeg)
+![免费域名注册页面截图](https://869hr.uk/images/dnshe-domain/image-1-1-1024x531.webp)
 
 你可以先输入自己想要的前缀。
 
@@ -179,7 +181,7 @@ DNSHE 后台提供免费域名注册、域名管理、DNS 解析、DNS 服务器
 
 这比初始 1 年有效期的后缀更省心，尤其适合绑定到 Cloudflare 后长期保留。
 
-![ccwu.cc有效期截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-9adb7cebde6d67ba173a6e23df1cc908.png)
+![ccwu.cc有效期截图](https://869hr.uk/images/dnshe-domain/image-1-1024x405.png)
 
 ### 4. 注册完成后检查状态
 
@@ -195,7 +197,7 @@ DNSHE 后台提供免费域名注册、域名管理、DNS 解析、DNS 服务器
 - 剩余时间
 - 是否可以修改 DNS 服务器
 
-![域名状态检查截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-c2fcc2abc0689cf77d5c6278e2efa406.png)
+![域名状态检查截图](https://869hr.uk/images/dnshe-domain/image-6-1024x450.png)
 
 如果只是刚注册，状态可能显示"未解析"，这是正常的。后续添加 DNS 记录或托管到 Cloudflare 后，再进行解析即可，比如上图中未解析是我没有使用DNSHE提供的域名解析也没有使用DNS服务器托管到Cloudflare里，kjlw.ccwu.cc是我成功托管到了Cloudflare所以显示已委托派。
 
@@ -220,13 +222,13 @@ Cloudflare 官方文档说明，完整接入一个域名时，需要将域名的
 
 登录 Cloudflare 后，点击"添加网站"。
 
-![Cloudflare添加站点截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-97257fa1ef0c295989523d4e65b6864e.png)
+![Cloudflare添加站点截图](https://869hr.uk/images/dnshe-domain/image-3-1024x535.webp)
 
 输入你注册的免费域名，例如：`kjlw.ccwu.cc`
 
 Cloudflare 会开始扫描域名，并给你分配两个 DNS 服务器地址。
 
-![Cloudflare分配NS截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-2f7be5f3ebaffa62c94ab00a8ab94378.png)
+![Cloudflare分配NS截图](https://869hr.uk/images/dnshe-domain/image-4-1024x499.webp)
 
 一般格式类似：
 
@@ -241,11 +243,11 @@ Cloudflare 会开始扫描域名，并给你分配两个 DNS 服务器地址。
 
 将默认 DNS 服务器改成 Cloudflare 提供的两个 nameserver。
 
-![修改DNS服务器截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-2bd695958a8b6352cf70a44cf337c66f.jpeg)
+![修改DNS服务器截图](https://869hr.uk/images/dnshe-domain/image-5-1024x419.webp)
 
 保存后等待生效。
 
-![DNS服务器保存成功截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-30dd3dc1c612658ff5e7d38768a082a5.png)
+![DNS服务器保存成功截图](https://869hr.uk/images/dnshe-domain/image-2-1024x413.webp)
 
 一般情况下，Cloudflare 检测生效可能需要几分钟到数小时，部分 DNS 缓存环境可能会更久。
 
@@ -253,7 +255,7 @@ Cloudflare 会开始扫描域名，并给你分配两个 DNS 服务器地址。
 
 Cloudflare 激活域名后，就可以进入 DNS 页面添加解析。
 
-![Cloudflare DNS解析记录截图](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/images/DNSHE%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D%E6%B3%A8%E5%86%8C%E6%95%99%E7%A8%8B-%E5%AE%9E%E6%B5%8Bccwu.cc%E5%88%9D%E5%A7%8B10%E5%B9%B4%E6%9C%89%E6%95%88%E6%9C%9F%E6%97%A0%E9%99%90%E7%BB%AD%E6%9C%9F%E6%B0%B8%E4%B9%85%E4%BD%BF%E7%94%A8-%E5%8F%AF%E6%89%98%E7%AE%A1Cloudflare%E7%94%A8%E4%BA%8EVPS-%E9%9D%A2%E6%9D%BF%E4%B8%8E%E8%87%AA%E5%BB%BA%E5%8D%9A%E5%AE%A2-58d79ff6951bbc5e312afe2d323ce973.jpeg)
+![Cloudflare DNS解析记录截图](https://869hr.uk/images/dnshe-domain/image-5-1-1024x398.webp)
 
 常见记录如下：
 
