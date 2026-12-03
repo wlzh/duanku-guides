@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 175 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 176 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -152,6 +152,7 @@
 - [Telegram注册总是失败？这套保姆级教程带你低至 $0.5 成本成功上岸！住宅IP+接码平台+全流程](../articles/telegram-register-tutorial-0-5-ip-shorts.md)：详细教程：Telegram注册总是失败？这套保姆级教程带你低至 $0.5 成本成功上岸！住宅IP+接码平台+全流程
 - [Telegram SMS Fee 是什么？收费原因、unavailable 与登录排查](../articles/telegram-sms-5-free.md)：解释 Telegram SMS Fee 的官方原因，区分付费要求、unavailable 和验证码未收到，提供官方登录排查入口，不承诺免费绕过。
 - [Telegram登录要付费？SMS Fee免费跳过方法大全](../articles/telegram-sms-fee-free.md)：整理 Telegram 登录时出现 SMS Fee 的常见原因和可尝试的免费处理方式，包含设备切换、已有会话验证及失败条件说明。
+- [极搜关停之后，Telegram 搜群、机器人和万群清单怎么用](../articles/telegram.md)：极搜关停后，Telegram 中文搜索、群组与机器人生态怎么走。含关停时间线、退款规则、6 个替代搜索机器人、40 多个实用机器人和两个万群目录。
 - [Tello 月租$5被扣$6.85？改账单地址到免税州，每月立省$1.85 手把手教程](../articles/tello-5-6-85-1-tutorial.md)：Tello 月租$5被扣$6.85？多出的 $1.85 全是销售税。手把手教你把账单地址改到免税州或爱达荷低税州，每月立省 $1.85、一年省 $22 的完整教程。
 - [美区 Apple ID 注册成功后别急着充值，先做这 7 项防锁检查](../articles/us-apple-id-after-register-anti-lock-checklist.md)：美区 Apple ID 注册成功只是第一步，本文讲注册后第一周为什么最容易出问题，以及双重认证、付款方式、地址税州、礼品卡节奏和被锁后的官方申诉路径该怎么一步步处理。
 - [编程小白Vibe Coding 必看：使用 prd-manager 8 种文档，一个想法指导 AI 准确 Coding到上线部署全部到位](../articles/vibe-coding--usage-prd-manager-8---ai--codingdeplo.md)：这篇文章完整整理 prd-manager v2.0.0 的 8 类文档、版本治理、测试驱动和运维支持，帮助你用结构化方式提升 AI Coding 准确性。

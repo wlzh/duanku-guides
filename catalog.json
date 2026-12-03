@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-01T09:20:31.000Z",
+  "sourceUpdatedAt": "2026-12-03T09:24:27.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 255,
+  "count": 256,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -102,8 +102,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 19,
+      "itemCount": 20,
       "videoIds": [
+        "7q1YfCGEPt8",
         "hlTgm83t4F4",
         "sNyanTFLSPo",
         "DnOKC9uBw00",
@@ -5653,6 +5654,32 @@
       "blogUrl": "https://869hr.uk/2026/tech/telegram-sms-fee-free/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/telegram-sms-fee-free.md",
       "videoUrl": "https://www.youtube.com/watch?v=I2opyeIrq_s"
+    },
+    {
+      "id": "telegram",
+      "title": "极搜关停之后，Telegram 搜群、机器人和万群清单怎么用",
+      "description": "极搜关停后，Telegram 中文搜索、群组与机器人生态怎么走。含关停时间线、退款规则、6 个替代搜索机器人、40 多个实用机器人和两个万群目录。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "Telegram",
+        "极搜",
+        "Telegram机器人",
+        "Telegram群组",
+        "Telegram搜索"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
+      "publishedAt": "2026-12-03T09:24:27.000Z",
+      "updatedAt": "2026-12-03T09:24:27.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/telegram/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/telegram.md",
+      "videoUrl": "https://www.youtube.com/watch?v=7q1YfCGEPt8"
     },
     {
       "id": "tello-5-6-85-1-tutorial",
