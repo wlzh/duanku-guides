@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-05T16:44:17.000Z",
+  "sourceUpdatedAt": "2026-12-06T14:27:20.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 257,
+  "count": 258,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -56,8 +56,9 @@
       "blogUrl": "https://869hr.uk/series/american-cloud-resident/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/american-cloud-resident.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 9,
+      "itemCount": 10,
       "videoIds": [
+        "PDXJ7bd0ev0",
         "-2Yi_NcEzJI",
         "EVzMZnwntiY",
         "ZTr-QzLTT1c",
@@ -333,7 +334,7 @@
       "blogUrl": "https://869hr.uk/series/global-payments-and-finance/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/global-payments-and-finance.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 31,
+      "itemCount": 32,
       "videoIds": [
         "NiIswP2iT0c",
         "4aFwSHXv090",
@@ -365,7 +366,8 @@
         "EVzMZnwntiY",
         "1V50lMeHgMw",
         "7OaZo3gajQ4",
-        "Zo26b41w2so"
+        "Zo26b41w2so",
+        "PDXJ7bd0ev0"
       ]
     }
   ],
@@ -5436,6 +5438,33 @@
       "blogUrl": "https://869hr.uk/2026/tech/small-account-ai-video-scaling-method/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/small-account-ai-video-scaling-method.md",
       "videoUrl": null
+    },
+    {
+      "id": "sofi-checking-480-tutorial",
+      "title": "美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！",
+      "description": "美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "SoFi",
+        "美国银行开户",
+        "ITIN",
+        "美国银行账户",
+        "Checking账户"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLZ3bI9CowsE8",
+        "PLpBi3Wpk7OYjEzCOqJh5ojUt8IQm6kYUW"
+      ],
+      "publishedAt": "2026-12-06T14:27:20.000Z",
+      "updatedAt": "2026-12-06T14:27:20.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/sofi-checking-480-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/sofi-checking-480-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=PDXJ7bd0ev0"
     },
     {
       "id": "sound-guard-mac",

@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 177 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 178 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -147,6 +147,7 @@
 - [Shadowsocks 完全指南：从零开始掌握科学上网核心工具小白必看](../articles/shadowsocks-guide-vpn-tools.md)：从零解释 Shadowsocks 的工作方式、与传统 VPN 的差异、常用客户端和基础配置流程，并整理连接验证与常见故障排查。
 - [对决MCP的SLOP协议：以HTTP为核心的下一代AI协作框架 | 2025完全指南](../articles/slop-introduce.md)：深度解析SLOP协议的设计理念与技术架构，揭秘其如何通过HTTP标准化接口实现AI工具的互联互通。包含GitHub开源项目地址、开发者快速接入指南以及与传统MCP协议的对比分析，助您掌握未来AI协作新范式。
 - [中小账号 AI 视频怎么放量？从 14 条 1404 万播放里提炼的方法](../articles/small-account-ai-video-scaling-method.md)：本期素材里 AI 全民制作人有 14 条作品、13 个账号、合计 1404 万播放，中小账号也能拿高播放，本文把这个现象拆成选类、做系列、测变量的三步方法。
+- [美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！](../articles/sofi-checking-480-tutorial.md)：美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！。
 - [Sound Guard：Mac 长时间无声自动归零音量，避免突然外放的开源工具](../articles/sound-guard-mac.md)：Sound Guard 是一款开源 macOS 菜单栏音量保护工具：设备长时间没有播放活动时自动将输出音量归零，并通过设备白名单、保守检测和确认式恢复降低突然外放风险。
 - [复星国际证券港美股开户保姆级教程：香港银行绑定+港币美元入金全流程](../articles/step-by-tutorial.md)：老范及助理团队自2024年以来线上协助很多兄弟开通港美股账户，为超多高净值用户对接香港新加坡美国各银行/网点/RM，还亲自陪同多位超高净值大佬设立离岸公司、身份规划、信托等各类资产配置方案。
 - [免公司开通Stripe香港个人账户：从注册、激活到KYC验证实操全流程](../articles/stripe-register-kyc.md)：海外生活、留学、开户必备身份证明 其他，按实操流程，把 Stripe 香港个人账户从注册、KYC、绑香港银行卡，到通过身份审核的过程捋一遍 但如果你后面真要接到产品里，我建议提前准备好这些。
