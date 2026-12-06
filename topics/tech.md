@@ -53,7 +53,7 @@
 - [0元白嫖两个顶级域名！.bond/.cyou首年免费+Cloudflare托管保姆级教程](../articles/cloudflare-0-domain-bond-cyou-free-step-tutorial.md)：还支持自定义NS，可无缝接入Cloudflare托管，免费域名+免费CDN+免费SSL一起打通，个人项目上线基本0成本
 - [只需1分钟注册永久免费域名！有邮箱即可，不需绑卡，1个邮箱可得到2个域名，且可托管Cloudflare](../articles/cloudflare-1-register-free-domain-card-2.md)：Cloudflare 临时邮箱搭建教程，覆盖域名托管、邮件路由、D1、KV、Workers、Pages 部署和常见配置。
 - [2FA密钥自己管！部署在Cloudflare Workers上的免费自托管验证器](../articles/cloudflare-2fa-deploy-workers-free.md)：2FA密钥管理器，部署在Cloudflare Workers上，免费自托管，AES-GCM加密，支持20+格式互导
-- [大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s](../articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
+- [大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s](../articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
 - [部署在 Cloudflare Workers 上的免费自托管 2FA 管理器，支持 20+ 格式互导](../articles/cloudflare-deploy-workers-free-2fa-20.md)：这个开源项目让你用 Cloudflare Workers 免费自托管 2FA 管理器，零成本、数据完全自主可控
 - [🔥零成本5分钟搞定！Cloudflare Tunnel + Docker容器化搭建长期稳定节点 手把手喂饭教程](../articles/cloudflare-tunnel-docker-tutorial.md)：详细教程：零成本5分钟搞定！Cloudflare Tunnel + Docker容器化搭建长期稳定节点 手把手喂饭教程，涵盖视频教程等知识点
 - [零基础 Cloudflare 优选教程｜网站速度翻倍提升](../articles/cloudflare-tutorial.md)：面向零基础读者介绍 Cloudflare 优选 IP 的原理、测速筛选、线路配置和结果验证，重点说明不同运营商的延迟与丢包差异。

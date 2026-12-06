@@ -1,8 +1,8 @@
-# 大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s
+# 大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s
 
 二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
 
-> 完整图文与持续更新版本：[大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s](https://869hr.uk/2026/tech/cloudflare-china-accel/)
+> 完整图文与持续更新版本：[大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s](https://869hr.uk/2026/tech/cloudflare-china-accel/)
 
 ## 内容信息
 
@@ -26,9 +26,9 @@
 
 ## 视频介绍
 
-本视频由 短裤AI分享 制作，时长约 27 分钟。
+本视频由 短裤AI分享 制作，时长约 29 分钟。
 
-## 大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s
+## 大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s
 
 ## 本期重点
 
@@ -411,7 +411,7 @@ VPS VIRCS
 
 ## 参考链接
 
-- [YouTube视频原地址](https://www.youtube.com/watch?v=heCxorw9iew)
+- [YouTube视频原地址](https://www.youtube.com/watch?v=lQVbAw-z42E)
 
 ---
 

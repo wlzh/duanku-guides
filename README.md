@@ -43,7 +43,7 @@
 
 ## 最近更新
 
-- [大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s](articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
+- [大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s](articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
 - [极搜关停之后，Telegram 搜群、机器人和万群清单怎么用](articles/telegram.md)：极搜关停后，Telegram 中文搜索、群组与机器人生态怎么走。含关停时间线、退款规则、6 个替代搜索机器人、40 多个实用机器人和两个万群目录。
 - [3欧开卡返3欧话费！克罗地亚A1 eSIM保姆教程：零月租免实名，大陆激活，保号450天](articles/3-card-a1-esim-450-tutorial.md)：克罗地亚A1 eSIM保姆教程：3欧开卡返3欧话费，零月租保号450天 本期重点 这期讲一张最近被两位博主先后验证过的海外卡，克罗地亚 A1 的 eSIM。
 - [AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透](articles/ai-desktop-20-tools-compare-computer-use.md)：Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。

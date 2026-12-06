@@ -9,7 +9,7 @@
 
 ## 系列目录
 
-1. [大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s](../articles/cloudflare-china-accel.md) · [博客原文](https://869hr.uk/2026/tech/cloudflare-china-accel/) · [YouTube](https://www.youtube.com/watch?v=lQVbAw-z42E)
+1. [大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s](../articles/cloudflare-china-accel.md) · [博客原文](https://869hr.uk/2026/tech/cloudflare-china-accel/) · [YouTube](https://www.youtube.com/watch?v=lQVbAw-z42E)
 2. [每天白嫖 30GB 纯净静态住宅IP流量：URnetwork 去中心化网络与全球住宅 IP 全平台上手](../articles/30gb-ip-urnetwork.md) · [博客原文](https://869hr.uk/2026/tech/30gb-ip-urnetwork/) · [YouTube](https://www.youtube.com/watch?v=ORtblo6zBYc)
 3. [免费eSIM来了！又一家做任务领免费流量，送英国家庭宽带IP，流量永不过期，Airvoy开通教程！](../articles/free-esim-ip-airvoy-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/free-esim-ip-airvoy-tutorial/) · [YouTube](https://www.youtube.com/watch?v=JQPfi9BSFy8)
 4. [不支持eSIM的国产手机，白嫖法国USIMS永久免费流量教程](../articles/esim-mobile-usims-free-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/esim-mobile-usims-free-tutorial/) · [YouTube](https://www.youtube.com/watch?v=GM-kNpYAUVI)
