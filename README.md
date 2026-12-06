@@ -11,7 +11,7 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：256 篇
+- 当前收录：257 篇
 
 ## 专题导航
 
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：176 篇
+- [技术](topics/tech.md)：177 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -37,12 +37,13 @@
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：53 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
-- [出海网络搭建](series/overseas-network.md)：28 个视频
+- [出海网络搭建](series/overseas-network.md)：29 个视频
 - [出海 VPS](series/vps.md)：16 个视频
 - [出海支付、银行卡与金融](series/global-payments-and-finance.md)：31 个视频
 
 ## 最近更新
 
+- [大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s](articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
 - [极搜关停之后，Telegram 搜群、机器人和万群清单怎么用](articles/telegram.md)：极搜关停后，Telegram 中文搜索、群组与机器人生态怎么走。含关停时间线、退款规则、6 个替代搜索机器人、40 多个实用机器人和两个万群目录。
 - [3欧开卡返3欧话费！克罗地亚A1 eSIM保姆教程：零月租免实名，大陆激活，保号450天](articles/3-card-a1-esim-450-tutorial.md)：克罗地亚A1 eSIM保姆教程：3欧开卡返3欧话费，零月租保号450天 本期重点 这期讲一张最近被两位博主先后验证过的海外卡，克罗地亚 A1 的 eSIM。
 - [AI替你操作电脑：20个工具全景对比，浏览器自动化+Computer Use一篇讲透](articles/ai-desktop-20-tools-compare-computer-use.md)：Anthropic 把 computer use 做成了 API 能力，官方仓库 挂 2.14 万星，里面有个 computer-use-demo，带虚拟机沙箱的网页界面，模型在里面看屏幕、点鼠标，这是很多人第一次看 AI 操作电脑的起点。
@@ -72,7 +73,6 @@
 - [美区 Apple ID 注册成功后别急着充值，先做这 7 项防锁检查](articles/us-apple-id-after-register-anti-lock-checklist.md)：美区 Apple ID 注册成功只是第一步，本文讲注册后第一周为什么最容易出问题，以及双重认证、付款方式、地址税州、礼品卡节奏和被锁后的官方申诉路径该怎么一步步处理。
 - [买 VPS 别再翻论坛了！一张表扫全网优惠：大坝 VPS 优惠大超市实测](articles/youtube-bUWjU0yn5M0.md)：我最近就把这个活儿交给了一个站——[大坝的 VPS 优惠大超市]( 它是什么 说白了它就是个优惠聚合站，把常年有年付特价的商家都攒到了一块儿。
 - [免公司开通Stripe香港个人账户：从注册、激活到KYC验证实操全流程](articles/stripe-register-kyc.md)：海外生活、留学、开户必备身份证明 其他，按实操流程，把 Stripe 香港个人账户从注册、KYC、绑香港银行卡，到通过身份审核的过程捋一遍 但如果你后面真要接到产品里，我建议提前准备好这些。
-- [大坝的资源收集站使用指南：搜索、分类与实战教程入口](articles/doc.869hr.uk.md)：大坝的资源收集站使用指南：介绍 100T+ 资源目录、关键词搜索、平台筛选、月份归档和实战教程入口，并说明本站与资源站的运营关系及使用边界。
 
 ## 使用说明
 

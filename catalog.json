@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-03T09:24:27.000Z",
+  "sourceUpdatedAt": "2026-12-05T16:44:17.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 256,
+  "count": 257,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -262,8 +262,9 @@
       "blogUrl": "https://869hr.uk/series/overseas-network/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/overseas-network.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 28,
+      "itemCount": 29,
       "videoIds": [
+        "lQVbAw-z42E",
         "ORtblo6zBYc",
         "JQPfi9BSFy8",
         "GM-kNpYAUVI",
@@ -2213,6 +2214,32 @@
       "blogUrl": "https://869hr.uk/2026/tech/cloudflare-2fa-deploy-workers-free/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/cloudflare-2fa-deploy-workers-free.md",
       "videoUrl": "https://www.youtube.com/watch?v=9ivKtK818vI"
+    },
+    {
+      "id": "cloudflare-china-accel",
+      "title": "大陆访问托管到 Cloudflare 的自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s",
+      "description": "二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "Cloudflare",
+        "CDN加速",
+        "大陆访问",
+        "网站加速",
+        "优选域名"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYh3kMT-egNWr8Bba0jdyttw"
+      ],
+      "publishedAt": "2026-12-05T16:44:17.000Z",
+      "updatedAt": "2026-12-05T16:44:17.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/cloudflare-china-accel/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/cloudflare-china-accel.md",
+      "videoUrl": "https://www.youtube.com/watch?v=lQVbAw-z42E"
     },
     {
       "id": "cloudflare-deploy-workers-free-2fa-20",
