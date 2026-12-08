@@ -418,7 +418,7 @@ VPS VIRCS
 ## 相关推荐
 
 - [2026最新免费域名！免绑信用卡，初始给10年还可无限续期，手把手教你托管Cloudflare全流程](https://869hr.uk/2026/tech/2026freedomaincard-10-cloudflare/)
-- [永久免费域名注册绑定全攻略🌐 无需信用卡，完美挂靠Cloudflare，建站/搭节点必备，且可商业化！(一个邮箱白嫖6个) | 零基础喂饭教程](https://869hr.uk/2026/tech/free-domain-cloudflare-tutorial/)
+- [永久免费域名注册绑定全攻略🌐 无需信用卡，完美挂靠Cloudflare，建站/搭节点必备，且可商业化！(一个邮箱白嫖6个) | 零基础喂饭教程](https://869hr.uk/2026/tutorial/free-domain-cloudflare-tutorial/)
 - [只需1分钟注册永久免费域名！有邮箱即可，不需绑卡，1个邮箱可得到2个域名，且可托管Cloudflare](https://869hr.uk/2026/tech/cloudflare-1-register-free-domain-card-2/)
 
 ---
