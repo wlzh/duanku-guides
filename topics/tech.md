@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 178 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 179 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -131,6 +131,7 @@
 - [用 OpenClaw 搭建全自动 AI 资讯站：从抓取到 Youmind 创作再到公众号发布文章，一键躺平！🤖](../articles/openclaw-ai-youmind.md)：详细教程：用 OpenClaw 搭建全自动 AI 资讯站：从抓取到 Youmind 创作再到公众号发布文章，一键躺平！，涵盖视频教程等知识点
 - [🔥 OpenClaw火力，利用TG Topics实现多任务高并发：任务同时下发，告别AI反应慢 小白喂饭级配置](../articles/openclaw-tg-topics--ai-config.md)：本期视频解决OpenClaw最大的痛点：AI反应慢卡住后续任务。想同时安排十件事？用Telegram Topics功能开启OpenClaw的"多线程并发"模式，让一个群变成你的千军万马指挥部。
 - [甲骨文云永久免费VPS成功申请指南 | 详细资源配置与步骤解析](../articles/oracle-vps.md)：2025年最新Oracle Cloud免费服务器申请教程，包含完整的注册流程、信用卡绑定技巧和服务器配置指南。详细介绍如何避免常见的审核问题，优化服务器性能，配置安全组和网络设置。提供多地区服务器测评、性能对比和使用建议，帮助你最大化利用Oracle免费服务器资源，打造自己的云端服务。
+- [Otero College 申请教程：用中国资料逐栏填写，提交前必须核对这些选项](../articles/otero-college-apply-tutorial.md)：Otero College 申请教程：中国资料填写与 edu 邮箱时效提醒 本期重点 Otero College 是美国科罗拉多州 La Junta 的社区学院。
 - [2026护照办理全流程揭秘：只需跑一次，120元搞定！海外生活、留学、开户必备身份证明](../articles/passport-2026-process-guide.md)：2026护照办理最新流程详解，覆盖预约、材料、费用、领取与海外开户/eSIM应用场景，附完整实操截图与视频说明。
 - [PayPal无卡开通GPT Plus全流程教程｜无需信用卡｜2026最新方法](../articles/paypal-card-gpt-plus-tutorial.md)：介绍无需信用卡、通过 PayPal 开通 ChatGPT Plus 的完整流程，重点说明试用资格检查、账号准备、支付绑定和失败排查。
 - [美区PayPal注册及稳定养号保姆级教程：Claude等AI订阅+App Store绑定全流程](../articles/paypal-register-step-by-claude-ai-app-tutorial.md)：结束绑卡 至此，美区 PayPal 的注册和绑定 App Store 就搞定了， 搞一个美区 PayPal 是真香啊，美区订阅再也不用充值礼品卡了 ，礼品卡充值和退款、资金利用都非常不方便。

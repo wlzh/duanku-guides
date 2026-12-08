@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 258,
+  "count": 259,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -103,8 +103,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 20,
+      "itemCount": 21,
       "videoIds": [
+        "pvxITMitoaQ",
         "7q1YfCGEPt8",
         "hlTgm83t4F4",
         "sNyanTFLSPo",
@@ -4994,6 +4995,32 @@
       "blogUrl": "https://869hr.uk/2025/tech/oracle-vps/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/oracle-vps.md",
       "videoUrl": "https://www.youtube.com/watch?v=aDBLhbT6esM"
+    },
+    {
+      "id": "otero-college-apply-tutorial",
+      "title": "Otero College 申请教程：用中国资料逐栏填写，提交前必须核对这些选项",
+      "description": "Otero College 申请教程：中国资料填写与 edu 邮箱时效提醒 本期重点 Otero College 是美国科罗拉多州 La Junta 的社区学院。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "Otero College",
+        "Otero申请",
+        "美国社区大学",
+        "中国资料申请",
+        "国际学生"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
+      "publishedAt": "2026-12-06T11:38:17.000Z",
+      "updatedAt": "2026-12-06T11:38:17.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/otero-college-apply-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/otero-college-apply-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=pvxITMitoaQ"
     },
     {
       "id": "passport-2026-process-guide",

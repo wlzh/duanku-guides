@@ -11,7 +11,7 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：258 篇
+- 当前收录：259 篇
 
 ## 专题导航
 
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：178 篇
+- [技术](topics/tech.md)：179 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -33,7 +33,7 @@
 
 - [美国云居民系列](series/american-cloud-resident.md)：10 个视频
 - [英国 Giffgaff 保号系列](series/giffgaff.md)：11 个视频
-- [基础软件与效率工具](series/software-and-tools.md)：20 个视频
+- [基础软件与效率工具](series/software-and-tools.md)：21 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：53 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
@@ -44,6 +44,7 @@
 ## 最近更新
 
 - [美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！](articles/sofi-checking-480-tutorial.md)：美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！。
+- [Otero College 申请教程：用中国资料逐栏填写，提交前必须核对这些选项](articles/otero-college-apply-tutorial.md)：Otero College 申请教程：中国资料填写与 edu 邮箱时效提醒 本期重点 Otero College 是美国科罗拉多州 La Junta 的社区学院。
 - [大陆访问 Cloudflare 自建站太慢？免费两步配 Cloudflare 优选加速，实测均值 3.672s → 0.534s](articles/cloudflare-china-accel.md)：二是 EdgeOne、ESA 承载大陆，腾讯云 EdgeOne、阿里云 ESA 走 Provision 接入，AxisNow 在你的账号里同步配置，费用按它们各自的套餐走，和 Cloudflare、AxisNow 的账单互不相干，EdgeOne 国际版有免费档，大陆加速需要中国站备案。
 - [极搜关停之后，Telegram 搜群、机器人和万群清单怎么用](articles/telegram.md)：极搜关停后，Telegram 中文搜索、群组与机器人生态怎么走。含关停时间线、退款规则、6 个替代搜索机器人、40 多个实用机器人和两个万群目录。
 - [3欧开卡返3欧话费！克罗地亚A1 eSIM保姆教程：零月租免实名，大陆激活，保号450天](articles/3-card-a1-esim-450-tutorial.md)：克罗地亚A1 eSIM保姆教程：3欧开卡返3欧话费，零月租保号450天 本期重点 这期讲一张最近被两位博主先后验证过的海外卡，克罗地亚 A1 的 eSIM。
@@ -72,7 +73,6 @@
 - [Gemini Pro 学生权益被取消后，真实在读学生如何合规申诉](articles/gemini-pro-student-appeal-legitimate-checklist.md)：这篇只讲真实在读学生的合规申诉路径。先确认资格和材料一致性，再按被拒原因逐项修正，最后通过官方渠道提交，不教伪造证件，也不承诺一定通过。
 - [Clash DNS 老是漏？fake-ip、fallback 和 nameserver-policy 的排查清单](articles/clash-dns-leak-diagnosis-fakeip-fallback.md)：这篇不重复 Clash 全量配置讲解，只讲 DNS 泄露到底漏在哪里。按客户端接管、解析模式、解析链分工和症状归类的顺序查，比来回改一整份配置更快定位。
 - [美区 Apple ID 注册成功后别急着充值，先做这 7 项防锁检查](articles/us-apple-id-after-register-anti-lock-checklist.md)：美区 Apple ID 注册成功只是第一步，本文讲注册后第一周为什么最容易出问题，以及双重认证、付款方式、地址税州、礼品卡节奏和被锁后的官方申诉路径该怎么一步步处理。
-- [买 VPS 别再翻论坛了！一张表扫全网优惠：大坝 VPS 优惠大超市实测](articles/youtube-bUWjU0yn5M0.md)：我最近就把这个活儿交给了一个站——[大坝的 VPS 优惠大超市]( 它是什么 说白了它就是个优惠聚合站，把常年有年付特价的商家都攒到了一块儿。
 
 ## 使用说明
 
