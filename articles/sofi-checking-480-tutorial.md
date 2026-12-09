@@ -92,7 +92,7 @@
 
 #### 开户流程
 
-首先, 打开 [SoFi Refer ](https://www.sofi.com/invite/money?gcp=622d7532-7794-4056-af4a-5803401ad493&isAliasGcp=false&siid=a4f24efd-4daa-4bd0-9dc5-0836e3e0a64d)获取推荐的 25 丢在一边闲置, 然后同浏览器注册 后检索 SoFi 通过打开 Rakuten Rakuten Refer $50 邀请链接： www.rakuten.com/r/MSWNLZ?eeid=28187  的链接注册获取 250, 剩下的 300 在开户后通过 Wise DD 5000 并备注 Payroll 获取.
+首先, 打开 [SoFi Refer ](https://www.sofi.com/invite/money?gcp=622d7532-7794-4056-af4a-5803401ad493&isAliasGcp=false&siid=a4f24efd-4daa-4bd0-9dc5-0836e3e0a64d)获取推荐的 25 丢在一边闲置, 然后同浏览器注册 [Rakuten](https://www.rakuten.com/r/MSWNLZ?eeid=28187) 后检索 SoFi 通过打开 Rakuten 的链接注册获取 250, 剩下的 300 在开户后通过 Wise DD 5000 并备注 Payroll 获取.
 
 活动内容
 
@@ -106,15 +106,13 @@
 
 非常重要！
 
-首先, 打开 [SoFi Refer ](https://www.sofi.com/invite/money?gcp=622d7532-7794-4056-af4a-5803401ad493&isAliasGcp=false&siid=a4f24efd-4daa-4bd0-9dc5-0836e3e0a64d)获取推荐的 25 丢在一边闲置, 然后同浏览器注册 [Rakuten ](https://blog.enicat.com/posts/sofi-open-a-checking-account/www.rakuten.com/r/CATREP6?eeid=28187)后检索 SoFi 通过打开 Rakuten 的链接注册获取 250, 剩下的 300 在开户后通过 Wise DD 5000 并备注 Payroll 获取.
+首先, 打开 [SoFi Refer ](https://www.sofi.com/invite/money?gcp=622d7532-7794-4056-af4a-5803401ad493&isAliasGcp=false&siid=a4f24efd-4daa-4bd0-9dc5-0836e3e0a64d)获取推荐的 25 丢在一边闲置, 然后同浏览器注册 [Rakuten](https://www.rakuten.com/r/MSWNLZ?eeid=28187) 后检索 SoFi 通过打开 Rakuten 的链接注册获取 250, 剩下的 300 在开户后通过 Wise DD 5000 并备注 Payroll 获取.
 
 Rakuten Refer $50 邀请链接： www.rakuten.com/r/MSWNLZ?eeid=28187
 
 注册
 
 SoFi Crypto
-
- Refer $25 邀请链接：  [yunjumin.com/refer/sofi-cry](http://yunjumin.com/refer/sofi-cry)
 
 注册后，跳转页面
 
@@ -252,8 +250,7 @@ Rakuten 奖励要求首次入金满 $500.
 
 📎 本视频涉及资源：
 - SoFi Refer: https://www.sofi.com/invite/money?gcp=622d7532-7794-4056-af4a-5803401ad493&isAliasGcp=false&siid=a4f24efd-4daa-4bd0-9dc5-0836e3e0a64d
-- Rakuten: https://blog.enicat.com/posts/sofi-open-a-checking-account/www.rakuten.com/r/CATREP6?eeid=28187
-- yunjumin.com/refer/sofi-cry: http://yunjumin.com/refer/sofi-cry
+- Rakuten: https://www.rakuten.com/r/MSWNLZ?eeid=28187
 - Tello: https://tello.com/account/register?_referral=P3D5FNCH
 
 注意，相关视频中的内容，命令，脚本，代码，都在博客文章中会有 🔗https://869hr.uk
