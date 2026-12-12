@@ -103,8 +103,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 21,
+      "itemCount": 22,
       "videoIds": [
+        "yqPq7nlM7Xs",
         "pvxITMitoaQ",
         "7q1YfCGEPt8",
         "hlTgm83t4F4",
@@ -3928,7 +3929,9 @@
       "topics": [
         "tech"
       ],
-      "playlistIds": [],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
       "publishedAt": "2026-12-12T09:58:40.000Z",
       "updatedAt": "2026-12-12T10:36:53.000Z",
       "blogUrl": "https://869hr.uk/2026/tech/google-qr-verification-device-limit/",

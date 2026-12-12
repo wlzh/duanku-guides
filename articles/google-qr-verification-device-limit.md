@@ -12,6 +12,7 @@
 - 专题：技术
 - 关键词：谷歌扫码验证、谷歌验证次数过多、Google身份验证、二维码验证、Antigravity登录
 - 视频：https://www.youtube.com/watch?v=yqPq7nlM7Xs
+- 系列：[基础软件与效率工具](../series/software-and-tools.md)
 
 ## 正文
 

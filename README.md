@@ -33,7 +33,7 @@
 
 - [美国云居民系列](series/american-cloud-resident.md)：10 个视频
 - [英国 Giffgaff 保号系列](series/giffgaff.md)：11 个视频
-- [基础软件与效率工具](series/software-and-tools.md)：21 个视频
+- [基础软件与效率工具](series/software-and-tools.md)：22 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：53 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
