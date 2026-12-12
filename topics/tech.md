@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 179 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 180 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -102,6 +102,7 @@
 - [Giffgaff最新Wi-Fi Calling开启教程｜国内激活免漫游费，保号成本降低3倍](../articles/giffgaff-wi-fi-calling-3-tutorial.md)：1磅，充值10英镑有20年保号，立马变成60年保号 这期，我们将Giffgaff最新开启Wi-Fi Calling教程，开启后让您的使用成本变得更低，保号成本降低3倍，开卡10欧，由20年保号变为保号60年 1
 - [GitHub学生认证10分钟速通教程｜免费领Pro包年+AI工具](../articles/github-10-free-pro-ai-tools-tutorial.md)：演示 GitHub Student 学生认证的材料准备、网络与设备配合、提交和复核流程，以及认证后领取 Pro 和开发者工具权益的方法。
 - [Google Gemini Pixel一年Pro免费领取，手把手教程](../articles/google-gemini-pixel-pro-free-tutorial.md)：介绍通过符合条件的 Google Pixel 权益领取一年 Gemini Pro 的验证入口、操作步骤和订阅确认方法，并说明资格与地区限制。
+- [谷歌扫码验证次数过多的多种解决办法｜YouTube应用扫码/降级插件/换亚太节点](../articles/google-qr-verification-device-limit.md)：谷歌扫码验证提示设备使用次数过多时，本文记录 YouTube 应用扫码、查看短信验证选项及更换网络的实测，并提供脱敏截图。
 - [GPT Business 最新 48 月优惠码大集合｜全球各国几十个优惠码，还没上的抓紧冲！](../articles/gpt-business-48.md)：GPT Business 最新 48 月优惠码大集合｜全球各国几十个优惠码，还没上的抓紧冲！教程，整理核心步骤、配置方法、常见问题和参考链接。
 - [GPT Plus太贵？教你用土区礼品卡超低价订阅！国内手机号可注册，无需海外信用卡（附3大购卡渠道对比）](../articles/gpt-plus-turkey-apple-gift-card-tutorial.md)：最近ChatGPT Plus特惠途径几乎覆没，美区20美元有些小贵？本教程教你通过土耳其区Apple ID+礼品卡方式，只需约78元人民币轻松订阅GPT Plus！零门槛，国内手机号即可注册，部分渠道直接支持支付宝付款，无需海外信用卡。
 - [纯干货：独立开发者|独立小团队如何在一周内搞定所有的资质开始在App Store/Steam/Stripe收款](../articles/indie-dev-payment.md)：详细指导独立开发者和小团队如何快速高效地完成公司注册、银行开户、邓白氏申请等流程，一周内搞定 App Store、Steam 和 Stripe 收款资质，助你快速开始创业之路。

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-06T14:27:20.000Z",
+  "sourceUpdatedAt": "2026-12-12T10:36:53.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 259,
+  "count": 260,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -3910,6 +3910,30 @@
       "blogUrl": "https://869hr.uk/2025/tutorial/google-one-gemini-students/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/google-one-gemini-students.md",
       "videoUrl": null
+    },
+    {
+      "id": "google-qr-verification-device-limit",
+      "title": "谷歌扫码验证次数过多的多种解决办法｜YouTube应用扫码/降级插件/换亚太节点",
+      "description": "谷歌扫码验证提示设备使用次数过多时，本文记录 YouTube 应用扫码、查看短信验证选项及更换网络的实测，并提供脱敏截图。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "谷歌扫码验证",
+        "谷歌验证次数过多",
+        "Google身份验证",
+        "二维码验证",
+        "Antigravity登录"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [],
+      "publishedAt": "2026-12-12T09:58:40.000Z",
+      "updatedAt": "2026-12-12T10:36:53.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/google-qr-verification-device-limit/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/google-qr-verification-device-limit.md",
+      "videoUrl": "https://www.youtube.com/watch?v=yqPq7nlM7Xs"
     },
     {
       "id": "gpt-business-48",
