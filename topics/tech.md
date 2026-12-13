@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 180 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 181 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -169,6 +169,7 @@
 - [嘉信券商开户教程｜全套大陆资料手把手教学，身份证即可开户，W-8BEN签署全流程](../articles/w-8ben-tutorial.md)：介绍使用中国大陆资料申请嘉信券商账户的准备材料、开户步骤和 W-8BEN 签署流程，并提示资格、税务和费用信息需以官方为准。
 - [嘉信证券W8-BEN填错补救教程，税率从24%降回10%，手把手填写上传](../articles/w8-ben-24-10-tutorial.md)：这是嘉信证券W8-BEN系列第二期教程。第一期请见：【海外投资】嘉信券商开户教程第一期｜全套大陆资料手把手教学，身份证即可开户，W-8BEN签署全流程
 - [WatermarkFlow：Mac 剪贴板图片一键加水印，开源原生批量平铺工具](../articles/watermark-flow-mac.md)：WatermarkFlow 是开源原生 macOS 水印工具，支持剪贴板、拖放与文件导入，提供文字、Logo、单个和满屏平铺水印、自动对比、模板及全局快捷键。
+- [海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学](../articles/wechat-overseas-unlock-no-friends-tutorial.md)：海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学。
 - [WeChat Radar 微信群聊情报看板｜一键聚合群消息、话题、链接和趋势，本地运行零上传](../articles/wechat-radar.md)：介绍 WeChat Radar 本地优先的微信群聊情报看板，说明消息、话题、链接和高信号人物的聚合方式、技术栈、安装与数据边界。
 - [Window Layout Memory：Mac 切换单双屏后自动恢复窗口位置的开源工具](../articles/window-layout-memory.md)：Window Layout Memory 是开源 macOS 窗口布局记忆工具，可按显示器组合保存窗口大小、位置和归属，并通过保守匹配、候选确认、历史回退与例外规则降低误恢复风险。
 - [Windows 一键部署 Hermes AI Agent 小白也能玩转 NousResearch 大模型！](../articles/windows-deploy-hermes-ai-agent.md)：想在 Windows 上体验强大的 NousResearch Hermes AI Agent，却被 WSL2 和复杂的环境配置劝退

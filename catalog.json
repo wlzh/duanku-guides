@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-12T10:36:53.000Z",
+  "sourceUpdatedAt": "2026-12-13T09:43:09.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 260,
+  "count": 261,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -103,8 +103,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 22,
+      "itemCount": 23,
       "videoIds": [
+        "BCvrORLXVCQ",
         "yqPq7nlM7Xs",
         "pvxITMitoaQ",
         "7q1YfCGEPt8",
@@ -6393,6 +6394,31 @@
       "blogUrl": "https://869hr.uk/2025/tools/wechat-multi-open/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/wechat-multi-open.md",
       "videoUrl": null
+    },
+    {
+      "id": "wechat-overseas-unlock-no-friends-tutorial",
+      "title": "海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学",
+      "description": "海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "微信",
+        "教程",
+        "视频教程",
+        "账号管理"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
+      "publishedAt": "2026-12-13T09:43:09.000Z",
+      "updatedAt": "2026-12-13T09:43:09.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/wechat-overseas-unlock-no-friends-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/wechat-overseas-unlock-no-friends-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=BCvrORLXVCQ"
     },
     {
       "id": "wechat-radar",
