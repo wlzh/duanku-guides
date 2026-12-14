@@ -11,11 +11,11 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：261 篇
+- 当前收录：262 篇
 
 ## 专题导航
 
-- [AI](topics/ai.md)：91 篇
+- [AI](topics/ai.md)：92 篇
 - [跨境收款](topics/cross-border-payments.md)：1 篇
 - [学习资源](topics/learning-resource.md)：3 篇
 - [生活](topics/life.md)：1 篇
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：181 篇
+- [技术](topics/tech.md)：182 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -33,9 +33,9 @@
 
 - [美国云居民系列](series/american-cloud-resident.md)：10 个视频
 - [英国 Giffgaff 保号系列](series/giffgaff.md)：11 个视频
-- [基础软件与效率工具](series/software-and-tools.md)：23 个视频
+- [基础软件与效率工具](series/software-and-tools.md)：24 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
-- [AI 产品与技术](series/ai-products-and-technology.md)：53 个视频
+- [AI 产品与技术](series/ai-products-and-technology.md)：54 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
 - [出海网络搭建](series/overseas-network.md)：29 个视频
 - [出海 VPS](series/vps.md)：16 个视频
@@ -43,6 +43,7 @@
 
 ## 最近更新
 
+- [手机怎么订阅 ChatGPT？iOS 礼品卡与安卓 Google Play 绑卡保姆级教程，Gemini 同理](articles/chatgpt-mobile-ios-card-google-play-step-tutorial.md)：APKPure 上的 Google Play Store 页面，开发者显示 Google LLC 装好应用 同样在 APKPure 里搜 ChatGPT，认准发布者 OpenAI 再装，装完登录你的账号；手机已经能正常打开 Play 商店的话，直接从商店下载更省事。
 - [海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学](articles/wechat-overseas-unlock-no-friends-tutorial.md)：海外新注册微信被风控？全网首发解法：无需好友辅助，人工申诉保姆级教学。
 - [谷歌扫码验证次数过多的多种解决办法｜YouTube应用扫码/降级插件/换亚太节点](articles/google-qr-verification-device-limit.md)：谷歌扫码验证提示设备使用次数过多时，本文记录 YouTube 应用扫码、查看短信验证选项及更换网络的实测，并提供脱敏截图。
 - [美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！](articles/sofi-checking-480-tutorial.md)：美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！。
@@ -72,7 +73,6 @@
 - [中小账号 AI 视频怎么放量？从 14 条 1404 万播放里提炼的方法](articles/small-account-ai-video-scaling-method.md)：本期素材里 AI 全民制作人有 14 条作品、13 个账号、合计 1404 万播放，中小账号也能拿高播放，本文把这个现象拆成选类、做系列、测变量的三步方法。
 - [Genie 4、LFM3 与 GPT-6.1 Terra 这波新闻，创作者先准备什么](articles/genie4-lfm3-gpt61-terra-creator-impact.md)：这篇只写 2026-10-28 第 6 期素材里给出的事实，不编造模型参数、价格和发布时间，重点是这波交互世界模型和电脑操作模型对选题、测试和工作流意味着什么。
 - [名人反差歌舞 MV 与女频漫剧怎么做成系列？角色锁定与每周更新打法](articles/ai-video-series-celebrity-dance-female-drama.md)：从本期趋势数据拆解两类 AI 视频的系列化打法。名人反差歌舞靠选角反差留人，女频漫剧靠同一角色换篇名测试，核心都是先锁定角色和画风再固定更新。
-- [Gemini Pro 学生权益被取消后，真实在读学生如何合规申诉](articles/gemini-pro-student-appeal-legitimate-checklist.md)：这篇只讲真实在读学生的合规申诉路径。先确认资格和材料一致性，再按被拒原因逐项修正，最后通过官方渠道提交，不教伪造证件，也不承诺一定通过。
 
 ## 使用说明
 

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-13T09:43:09.000Z",
+  "sourceUpdatedAt": "2026-12-14T16:09:12.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 261,
+  "count": 262,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -103,8 +103,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 23,
+      "itemCount": 24,
       "videoIds": [
+        "IPur8Vtnws0",
         "BCvrORLXVCQ",
         "yqPq7nlM7Xs",
         "pvxITMitoaQ",
@@ -156,8 +157,9 @@
       "blogUrl": "https://869hr.uk/series/ai-products-and-technology/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/ai-products-and-technology.md",
       "resourceUrl": "https://doc.869hr.uk/AIknowledge/",
-      "itemCount": 53,
+      "itemCount": 54,
       "videoIds": [
+        "IPur8Vtnws0",
         "XrhKvYiN_j4",
         "8RC4K0NQZaA",
         "qIzO8KdOKTU",
@@ -1685,6 +1687,34 @@
       "blogUrl": "https://869hr.uk/2026/tech/chatgpt-gopay-5-plus/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/chatgpt-gopay-5-plus.md",
       "videoUrl": "https://www.youtube.com/watch?v=xf4uBgeK158"
+    },
+    {
+      "id": "chatgpt-mobile-ios-card-google-play-step-tutorial",
+      "title": "手机怎么订阅 ChatGPT？iOS 礼品卡与安卓 Google Play 绑卡保姆级教程，Gemini 同理",
+      "description": "APKPure 上的 Google Play Store 页面，开发者显示 Google LLC 装好应用 同样在 APKPure 里搜 ChatGPT，认准发布者 OpenAI 再装，装完登录你的账号；手机已经能正常打开 Play 商店的话，直接从商店下载更省事。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "ChatGPT",
+        "ChatGPT Plus",
+        "ChatGPT订阅",
+        "手机订阅ChatGPT",
+        "Apple 礼品卡"
+      ],
+      "topics": [
+        "tech",
+        "ai"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu",
+        "PLpBi3Wpk7OYinOdd8WbQ_gbuSVMNgBLlI"
+      ],
+      "publishedAt": "2026-12-14T16:09:12.000Z",
+      "updatedAt": "2026-12-14T16:09:12.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/chatgpt-mobile-ios-card-google-play-step-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/chatgpt-mobile-ios-card-google-play-step-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=IPur8Vtnws0"
     },
     {
       "id": "chatgpt-team--15-1-50--48--promo",
