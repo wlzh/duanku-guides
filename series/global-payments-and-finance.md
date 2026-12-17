@@ -5,7 +5,7 @@
 - YouTube：[连续观看完整系列](https://www.youtube.com/playlist?list=PLpBi3Wpk7OYjEzCOqJh5ojUt8IQm6kYUW)
 - 博客：[系列图文页](https://869hr.uk/series/global-payments-and-finance/)
 - 配套资源：[大坝资源收集站](https://doc.869hr.uk/cross-border/)
-- 当前视频：32 个
+- 当前视频：33 个
 
 ## 系列目录
 
@@ -41,3 +41,4 @@
 30. [免公司开通Stripe香港个人账户：从注册、激活到KYC验证实操全流程](../articles/stripe-register-kyc.md) · [博客原文](https://869hr.uk/2026/tech/stripe-register-kyc/) · [YouTube](https://www.youtube.com/watch?v=7OaZo3gajQ4)
 31. [神卡BiyaPay身份证开户：ChatGPT/Claude等AI支付、USDT兑换、跨境汇款、美股交易手把手教程](../articles/chatgpt-card-biyapay-claude-ai-payment-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/chatgpt-card-biyapay-claude-ai-payment-tutorial/) · [YouTube](https://www.youtube.com/watch?v=Zo26b41w2so)
 32. [美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！](../articles/sofi-checking-480-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/sofi-checking-480-tutorial/) · [YouTube](https://www.youtube.com/watch?v=PDXJ7bd0ev0)
+33. [免海外地址证明：身份证开通Quppy个人IBAN钱包，激活Wise开美卡DD](../articles/quppy-iban-wise-card-dd.md) · [博客原文](https://869hr.uk/2026/tech/quppy-iban-wise-card-dd/) · [YouTube](https://www.youtube.com/watch?v=4K8qSq4sVOc)

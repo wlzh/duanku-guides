@@ -1,6 +1,6 @@
 # 技术
 
-本专题收录 182 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 183 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [0月租英国神卡Giffgaff保号助手 每次仅0.03英镑 由保号20年免费升到保号200年](../articles/0-card-giffgaff-03-20-free-200.md)：介绍 Giffgaff 低成本保号助手的安装、移动数据权限设置、自动保号流程和费用核对方法，并说明适用设备与使用限制。
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
@@ -140,6 +140,7 @@
 - [玩转香港PokePay虚拟卡：申请开卡、充值全攻略+返现活动  零成本开卡教程](../articles/pokepay-virtual-card-apply-tutorial.md)：本视频详细演示PokePay虚拟卡的注册、KYC身份认证、USDT充值、开卡、实体卡申请及绑定支付宝/微信全流程
 - [重磅！QQ官方机器人API原生对接OpenClaw！简单4步打造私人AI助手，Markdown等多媒体全面支持](../articles/qqbot-openclaw-official-api-tutorial.md)：这篇文章整理 QQ 官方机器人 API 原生对接 OpenClaw 的完整流程，涵盖开发者注册、机器人创建、密钥配置、三行命令接入，以及 Markdown 与多媒体能力说明。
 - [【资源运营神器Skills】完全开源，夸克网盘+GitHub一条龙全自动发布工具 (v1.2.0)！转存、归类、TG通知、站点更新一键搞定！手把手小白教程：从转存到发布全流程](../articles/quark-github-auto-publisher-skills-v1-2-0.md)：夸克网盘+GitHub一条龙自动化发布工具 v1.2.0：批量转存、自动归类、多仓库落盘、Telegram 通知、触发站点构建，手把手小白教程。
+- [免海外地址证明：身份证开通Quppy个人IBAN钱包，激活Wise开美卡DD](../articles/quppy-iban-wise-card-dd.md)：填写IBAN与受款方的转账表单 要点回顾 整条链路的核心是：凭身份证在 Quppy 完成 KYC，零成本拿到个人 IBAN 账户证明当海外地址证明；充值至少 50 USDT，是因为兑换英镑单笔最低 50 USDT；换好英镑后按 IBAN 转账给 Wise，大约 36 小时到账。
 - [美区 Apple ID 怎么注册：官方入口、付款方式与双重认证](../articles/register-iosid-foreign.md)：想注册美区 Apple ID，先分清新建账号还是改现有账号地区：走 Apple 官方入口创建账号，付款方式与双重认证按官方要求来，附注册后先核对什么。
 - [只需身份证！Roogoo Card 开卡充值消费全流程手把手教程，绑定支付宝微信畅享全球消费](../articles/roogoo-card-payment-tutorial.md)：手把手介绍 Roogoo Card 的身份证验证、开卡、稳定币充值、消费与账单检查流程，并说明绑定支付宝和微信前的注意事项。
 - [企业微信免Root虚拟定位打卡！0成本安卓手机100%成功教程](../articles/root-virtual-card-0-mobile-100-tutorial.md)：介绍基于 Android 调试 API 与地图定位 SDK 的免 Root 定位工具，涵盖安装、权限、位置选择、摇杆控制和结果验证。

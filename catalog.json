@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-14T16:09:12.000Z",
+  "sourceUpdatedAt": "2026-12-17T13:44:08.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 262,
+  "count": 263,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -56,8 +56,9 @@
       "blogUrl": "https://869hr.uk/series/american-cloud-resident/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/american-cloud-resident.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 10,
+      "itemCount": 11,
       "videoIds": [
+        "4K8qSq4sVOc",
         "PDXJ7bd0ev0",
         "-2Yi_NcEzJI",
         "EVzMZnwntiY",
@@ -339,7 +340,7 @@
       "blogUrl": "https://869hr.uk/series/global-payments-and-finance/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/global-payments-and-finance.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 32,
+      "itemCount": 33,
       "videoIds": [
         "NiIswP2iT0c",
         "4aFwSHXv090",
@@ -372,7 +373,8 @@
         "1V50lMeHgMw",
         "7OaZo3gajQ4",
         "Zo26b41w2so",
-        "PDXJ7bd0ev0"
+        "PDXJ7bd0ev0",
+        "4K8qSq4sVOc"
       ]
     }
   ],
@@ -5257,6 +5259,33 @@
       "blogUrl": "https://869hr.uk/2026/tech/quark-github-auto-publisher-skills-v1-2-0/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/quark-github-auto-publisher-skills-v1-2-0.md",
       "videoUrl": "https://www.youtube.com/watch?v=s1RhLDOGOfQ"
+    },
+    {
+      "id": "quppy-iban-wise-card-dd",
+      "title": "免海外地址证明：身份证开通Quppy个人IBAN钱包，激活Wise开美卡DD",
+      "description": "填写IBAN与受款方的转账表单 要点回顾 整条链路的核心是：凭身份证在 Quppy 完成 KYC，零成本拿到个人 IBAN 账户证明当海外地址证明；充值至少 50 USDT，是因为兑换英镑单笔最低 50 USDT；换好英镑后按 IBAN 转账给 Wise，大约 36 小时到账。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "Quppy",
+        "Quppy钱包",
+        "IBAN钱包",
+        "海外地址证明",
+        "地址证明"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLZ3bI9CowsE8",
+        "PLpBi3Wpk7OYjEzCOqJh5ojUt8IQm6kYUW"
+      ],
+      "publishedAt": "2026-12-17T13:44:08.000Z",
+      "updatedAt": "2026-12-17T13:44:08.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/quppy-iban-wise-card-dd/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/quppy-iban-wise-card-dd.md",
+      "videoUrl": "https://www.youtube.com/watch?v=4K8qSq4sVOc"
     },
     {
       "id": "register-iosid-foreign",
