@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-17T13:44:08.000Z",
+  "sourceUpdatedAt": "2026-12-19T01:08:11.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 263,
+  "count": 264,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -56,8 +56,9 @@
       "blogUrl": "https://869hr.uk/series/american-cloud-resident/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/american-cloud-resident.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 11,
+      "itemCount": 12,
       "videoIds": [
+        "Y_Nw21M75xA",
         "4K8qSq4sVOc",
         "PDXJ7bd0ev0",
         "-2Yi_NcEzJI",
@@ -4287,6 +4288,32 @@
       "blogUrl": "https://869hr.uk/2026/tech/itin-apply-card-capital-one-paypal-wise-tutorial/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/itin-apply-card-capital-one-paypal-wise-tutorial.md",
       "videoUrl": "https://www.youtube.com/watch?v=ZTr-QzLTT1c"
+    },
+    {
+      "id": "itin-register-irs-id-me-ssn-tutorial",
+      "title": "报税季有ITIN怎么注册IRS个人账户？ID.me验证无SSN手把手教程",
+      "description": "me 验证手把手教程 本期重点 有 ITIN、没有 SSN 也能注册美国国税局（IRS）的个人在线账户：走 ID。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "ITIN",
+        "IRS个人账户",
+        "ID.me验证",
+        "ID.me",
+        "美国报税"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLZ3bI9CowsE8"
+      ],
+      "publishedAt": "2026-12-19T01:08:11.000Z",
+      "updatedAt": "2026-12-19T01:08:11.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/itin-register-irs-id-me-ssn-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/itin-register-irs-id-me-ssn-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=Y_Nw21M75xA"
     },
     {
       "id": "itunes-payment-support",
