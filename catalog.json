@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-19T01:08:11.000Z",
+  "sourceUpdatedAt": "2026-12-27T07:08:00.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 264,
+  "count": 265,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -56,8 +56,9 @@
       "blogUrl": "https://869hr.uk/series/american-cloud-resident/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/american-cloud-resident.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 12,
+      "itemCount": 13,
       "videoIds": [
+        "POeSS72faWI",
         "Y_Nw21M75xA",
         "4K8qSq4sVOc",
         "PDXJ7bd0ev0",
@@ -341,7 +342,7 @@
       "blogUrl": "https://869hr.uk/series/global-payments-and-finance/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/global-payments-and-finance.md",
       "resourceUrl": "https://doc.869hr.uk/cross-border/",
-      "itemCount": 33,
+      "itemCount": 34,
       "videoIds": [
         "NiIswP2iT0c",
         "4aFwSHXv090",
@@ -375,7 +376,8 @@
         "7OaZo3gajQ4",
         "Zo26b41w2so",
         "PDXJ7bd0ev0",
-        "4K8qSq4sVOc"
+        "4K8qSq4sVOc",
+        "POeSS72faWI"
       ]
     }
   ],
@@ -5337,6 +5339,33 @@
       "blogUrl": "https://869hr.uk/2025/tech/register-iosid-foreign/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/register-iosid-foreign.md",
       "videoUrl": null
+    },
+    {
+      "id": "revolut-bank-card-apply-ssn-itin-detail-tutorial",
+      "title": "美区Revolut银行卡申请教程：没SSN用ITIN开户、卡费换汇成本与邀请奖励详解",
+      "description": "美区 Revolut 银行卡申请教程：谁能开户、用卡花多少钱、邀请奖励归谁 谁能办 申请美区 Revolut 个人账户，先看自己是否符合美国合法居住要求，再按美国开户指南备好身份证件和税号材料。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "Revolut",
+        "美区Revolut",
+        "Revolut开户",
+        "Revolut申请",
+        "Revolut教程"
+      ],
+      "topics": [
+        "tech"
+      ],
+      "playlistIds": [
+        "PLZ3bI9CowsE8",
+        "PLpBi3Wpk7OYjEzCOqJh5ojUt8IQm6kYUW"
+      ],
+      "publishedAt": "2026-12-27T07:08:00.000Z",
+      "updatedAt": "2026-12-27T07:08:00.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/revolut-bank-card-apply-ssn-itin-detail-tutorial/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/revolut-bank-card-apply-ssn-itin-detail-tutorial.md",
+      "videoUrl": "https://www.youtube.com/watch?v=POeSS72faWI"
     },
     {
       "id": "roogoo-card-payment-tutorial",

@@ -5,7 +5,7 @@
 - YouTube：[连续观看完整系列](https://www.youtube.com/playlist?list=PLpBi3Wpk7OYjEzCOqJh5ojUt8IQm6kYUW)
 - 博客：[系列图文页](https://869hr.uk/series/global-payments-and-finance/)
 - 配套资源：[大坝资源收集站](https://doc.869hr.uk/cross-border/)
-- 当前视频：33 个
+- 当前视频：34 个
 
 ## 系列目录
 
@@ -42,3 +42,4 @@
 31. [神卡BiyaPay身份证开户：ChatGPT/Claude等AI支付、USDT兑换、跨境汇款、美股交易手把手教程](../articles/chatgpt-card-biyapay-claude-ai-payment-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/chatgpt-card-biyapay-claude-ai-payment-tutorial/) · [YouTube](https://www.youtube.com/watch?v=Zo26b41w2so)
 32. [美国银行开户SoFi Checking 手把手教程，教你白嫖 480刀，放水了，快冲！](../articles/sofi-checking-480-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/sofi-checking-480-tutorial/) · [YouTube](https://www.youtube.com/watch?v=PDXJ7bd0ev0)
 33. [免海外地址证明：身份证开通Quppy个人IBAN钱包，激活Wise开美卡DD](../articles/quppy-iban-wise-card-dd.md) · [博客原文](https://869hr.uk/2026/tech/quppy-iban-wise-card-dd/) · [YouTube](https://www.youtube.com/watch?v=4K8qSq4sVOc)
+34. [美区Revolut银行卡申请教程：没SSN用ITIN开户、卡费换汇成本与邀请奖励详解](../articles/revolut-bank-card-apply-ssn-itin-detail-tutorial.md) · [博客原文](https://869hr.uk/2026/tech/revolut-bank-card-apply-ssn-itin-detail-tutorial/) · [YouTube](https://www.youtube.com/watch?v=POeSS72faWI)
