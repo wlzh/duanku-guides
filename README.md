@@ -43,6 +43,8 @@
 
 ## 最近更新
 
+- [美国实体手机号神卡Tello！5美元/月长期保号，eSIM+WiFi通话保姆级教程](articles/mobile-card-tello-5-esim-wifi-step-by-tutorial.md)：Tello 美国手机卡与 eSIM 配置教程：介绍套餐选择、注册购买、安装激活和 WiFi Calling 设置，以及长期保号与短信收发的注意事项。
+- [推荐几个折腾常用的检查IP各种属性的网站，包括检测住宅IP、检查延迟、路由信息、伪装检测等](articles/ip-check-dns.md)：推荐常用的IP检查工具网站，支持检测住宅IP、延迟、路由信息、伪装、风险值等多种属性，帮助您全面分析IP情况。
 - [做 YouTube 的第一年，我不仅领到了低保，还用 AI 打造了一条自动化生产线！](articles/youtube-ai.md)：从第一篇教程开始 如果你也想开始做 YouTube。
 - [美区Revolut银行卡申请教程：没SSN用ITIN开户、卡费换汇成本与邀请奖励详解](articles/revolut-bank-card-apply-ssn-itin-detail-tutorial.md)：美区 Revolut 银行卡申请教程：谁能开户、用卡花多少钱、邀请奖励归谁 谁能办 申请美区 Revolut 个人账户，先看自己是否符合美国合法居住要求，再按美国开户指南备好身份证件和税号材料。
 - [报税季有ITIN怎么注册IRS个人账户？ID.me验证无SSN手把手教程](articles/itin-register-irs-id-me-ssn-tutorial.md)：me 验证手把手教程 本期重点 有 ITIN、没有 SSN 也能注册美国国税局（IRS）的个人在线账户：走 ID。
@@ -71,8 +73,6 @@
 - [AI 歌舞与漫剧发布前先过一遍：肖像、歌曲与平台规则的避坑清单](articles/ai-video-copyright-portrait-checklist.md)：AI 歌舞 MV 与漫剧发布前，按肖像授权、歌曲版权与平台规则三条线自查：没有授权就不要用真实名人形象与热门歌曲做商业发布，优先原创角色与已授权音乐。
 - [Clash配置文件详解｜从零搞懂DNS、策略组、分流规则附实战](articles/clash-config-detail-dns.md)：逐项解析 Clash 配置文件中的 mixed-port、mode、DNS、策略组和分流规则，并结合示例说明常见配置错误与验证方法。
 - [Clash 配好之后先别急着换节点：测速、分流与 DNS 泄漏的三步验证清单](articles/clash-post-config-verification-checklist.md)：Clash 配置完成后，用测速、分流与 DNS 泄漏三步先定位问题在节点、规则还是 DNS，再决定换节点还是改配置，避免反复换节点却没解决配置问题。
-- [Gemini 学生权益失效怎么办：SheerID 真实材料核验与官方申诉](articles/gemini-pro-sheerid-tutorial.md)：Gemini 学生权益失效排查：核对活动资格、准备学校出具的真实材料，区分 SheerID 验证失败与 Google 订阅问题，并提供官方支持入口。
-- [Google账号换国家或地区：关联地区申请、Play商店与付款资料的区别](articles/google-change-country-area.md)：Google账号换国家或地区操作指南：区分账号关联地区、Google Play商店和付款资料，提供官方申请入口、操作步骤及限制，说明换区为什么不等于获得学生优惠或其他服务资格。
 
 ## 使用说明
 
