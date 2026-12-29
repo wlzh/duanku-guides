@@ -1,6 +1,6 @@
 # AI
 
-本专题收录 92 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
+本专题收录 93 篇公开内容。完整文章持续更新于 [869hr.uk](https://869hr.uk)。
 
 - [1分钟免费领取1年 Atomesus Prime：无限图片生成与聊天保姆教程](../articles/1-free-atomesus-prime-tutorial.md)：手把手演示免费领取 1 年 Atomesus Prime 的完整流程，说明活动入口、注册步骤、权益确认方法及领取失败时的排查要点。
 - [5分钟搭建0成本完全免费VPN节点-手把手喂饭级教程](../articles/5-0-free-vpn-tutorial.md)：因为是cloudflare的ip，如果一些对家庭宽带IP、纯净IP等有要求的，比如Claude、ChatGPT等软件，需要落地的，可以看评论区的链接开通，如果不会链式代理、落地IP配置等，可以看往期教程，或者访问博客链接 5分钟搭建0成本完全免费的VPN节点，手把手喂饭级教程
@@ -93,4 +93,5 @@
 - [Windows 一键部署 Hermes AI Agent 小白也能玩转 NousResearch 大模型！](../articles/windows-deploy-hermes-ai-agent.md)：想在 Windows 上体验强大的 NousResearch Hermes AI Agent，却被 WSL2 和复杂的环境配置劝退
 - [Windows电脑安装macOS系统完整教程，免费使用Mac专属AI软件VMware虚拟机手把手教学](../articles/windows-desktop-macos-free-mac-ai-vmware-tutorial.md)：介绍在 Windows 电脑中使用 VMware 安装 macOS 的准备条件、虚拟机配置、系统安装和常见故障排查，用于体验 Mac 专属软件。
 - [WorkBuddy 保姆级入门教程：从安装及注册到完成第一个游戏任务](../articles/workbuddy-beginner-install-register-tutorial.md)：面向新手介绍 WorkBuddy 桌面 AI 助理的下载安装、账号注册、基础配置和首个游戏任务执行流程，并说明权限与结果检查。
+- [做 YouTube 的第一年，我不仅领到了低保，还用 AI 打造了一条自动化生产线！](../articles/youtube-ai.md)：从第一篇教程开始 如果你也想开始做 YouTube。
 - [Zo2API逆向代理：免费白嫖Claude Opus4.7和GPT5.5，支持工具调用](../articles/zo2api-free-claude-opus4-7-gpt5-5-tools.md)：介绍 Zo2API 逆向代理的部署、账号与模型配置、工具调用和额度验证流程，并提示第三方服务、绑卡、可用性和合规风险。

@@ -11,11 +11,11 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：265 篇
+- 当前收录：266 篇
 
 ## 专题导航
 
-- [AI](topics/ai.md)：92 篇
+- [AI](topics/ai.md)：93 篇
 - [跨境收款](topics/cross-border-payments.md)：1 篇
 - [学习资源](topics/learning-resource.md)：3 篇
 - [生活](topics/life.md)：1 篇
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：185 篇
+- [技术](topics/tech.md)：186 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -33,7 +33,7 @@
 
 - [美国云居民系列](series/american-cloud-resident.md)：13 个视频
 - [英国 Giffgaff 保号系列](series/giffgaff.md)：11 个视频
-- [基础软件与效率工具](series/software-and-tools.md)：24 个视频
+- [基础软件与效率工具](series/software-and-tools.md)：25 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：54 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
@@ -43,6 +43,7 @@
 
 ## 最近更新
 
+- [做 YouTube 的第一年，我不仅领到了低保，还用 AI 打造了一条自动化生产线！](articles/youtube-ai.md)：从第一篇教程开始 如果你也想开始做 YouTube。
 - [美区Revolut银行卡申请教程：没SSN用ITIN开户、卡费换汇成本与邀请奖励详解](articles/revolut-bank-card-apply-ssn-itin-detail-tutorial.md)：美区 Revolut 银行卡申请教程：谁能开户、用卡花多少钱、邀请奖励归谁 谁能办 申请美区 Revolut 个人账户，先看自己是否符合美国合法居住要求，再按美国开户指南备好身份证件和税号材料。
 - [报税季有ITIN怎么注册IRS个人账户？ID.me验证无SSN手把手教程](articles/itin-register-irs-id-me-ssn-tutorial.md)：me 验证手把手教程 本期重点 有 ITIN、没有 SSN 也能注册美国国税局（IRS）的个人在线账户：走 ID。
 - [免海外地址证明：身份证开通Quppy个人IBAN钱包，激活Wise开美卡DD](articles/quppy-iban-wise-card-dd.md)：填写IBAN与受款方的转账表单 要点回顾 整条链路的核心是：凭身份证在 Quppy 完成 KYC，零成本拿到个人 IBAN 账户证明当海外地址证明；充值至少 50 USDT，是因为兑换英镑单笔最低 50 USDT；换好英镑后按 IBAN 转账给 Wise，大约 36 小时到账。
@@ -72,7 +73,6 @@
 - [Clash 配好之后先别急着换节点：测速、分流与 DNS 泄漏的三步验证清单](articles/clash-post-config-verification-checklist.md)：Clash 配置完成后，用测速、分流与 DNS 泄漏三步先定位问题在节点、规则还是 DNS，再决定换节点还是改配置，避免反复换节点却没解决配置问题。
 - [Gemini 学生权益失效怎么办：SheerID 真实材料核验与官方申诉](articles/gemini-pro-sheerid-tutorial.md)：Gemini 学生权益失效排查：核对活动资格、准备学校出具的真实材料，区分 SheerID 验证失败与 Google 订阅问题，并提供官方支持入口。
 - [Google账号换国家或地区：关联地区申请、Play商店与付款资料的区别](articles/google-change-country-area.md)：Google账号换国家或地区操作指南：区分账号关联地区、Google Play商店和付款资料，提供官方申请入口、操作步骤及限制，说明换区为什么不等于获得学生优惠或其他服务资格。
-- [Telegram SMS Fee 是什么？收费原因、unavailable 与登录排查](articles/telegram-sms-5-free.md)：解释 Telegram SMS Fee 的官方原因，区分付费要求、unavailable 和验证码未收到，提供官方登录排查入口，不承诺免费绕过。
 
 ## 使用说明
 

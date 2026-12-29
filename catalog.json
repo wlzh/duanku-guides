@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-27T07:08:00.000Z",
+  "sourceUpdatedAt": "2026-12-29T01:55:42.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 265,
+  "count": 266,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -106,8 +106,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 24,
+      "itemCount": 25,
       "videoIds": [
+        "0h-HkVaC6sE",
         "IPur8Vtnws0",
         "BCvrORLXVCQ",
         "yqPq7nlM7Xs",
@@ -6805,6 +6806,33 @@
       "blogUrl": "https://869hr.uk/2026/tech/youtube-Hy82RjFFnIs/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/youtube-Hy82RjFFnIs.md",
       "videoUrl": "https://www.youtube.com/watch?v=Hy82RjFFnIs"
+    },
+    {
+      "id": "youtube-ai",
+      "title": "做 YouTube 的第一年，我不仅领到了低保，还用 AI 打造了一条自动化生产线！",
+      "description": "从第一篇教程开始 如果你也想开始做 YouTube。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "短裤AI分享",
+        "YouTube",
+        "年度总结",
+        "AI自动化",
+        "内容创作"
+      ],
+      "topics": [
+        "tech",
+        "ai"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
+      "publishedAt": "2026-12-29T01:55:42.000Z",
+      "updatedAt": "2026-12-29T01:55:42.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/youtube-ai/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/youtube-ai.md",
+      "videoUrl": "https://www.youtube.com/watch?v=0h-HkVaC6sE"
     },
     {
       "id": "youtube-bUWjU0yn5M0",
