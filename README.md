@@ -11,11 +11,11 @@
 - Telegram：[M.Share AI 社群](https://t.me/tgmShareAI)
 - 微信群：[AI 技术交流群](https://qr.869hr.uk/aitech)
 - RSS：[订阅最新文章](https://869hr.uk/atom.xml)
-- 当前收录：266 篇
+- 当前收录：267 篇
 
 ## 专题导航
 
-- [AI](topics/ai.md)：93 篇
+- [AI](topics/ai.md)：94 篇
 - [跨境收款](topics/cross-border-payments.md)：1 篇
 - [学习资源](topics/learning-resource.md)：3 篇
 - [生活](topics/life.md)：1 篇
@@ -24,7 +24,7 @@
 - [软件](topics/software.md)：7 篇
 - [学习](topics/study.md)：1 篇
 - [技术支持](topics/support.md)：2 篇
-- [技术](topics/tech.md)：186 篇
+- [技术](topics/tech.md)：187 篇
 - [工具](topics/tools.md)：13 篇
 - [教程](topics/tutorial.md)：44 篇
 - [视频教程](topics/video-tutorials.md)：1 篇
@@ -33,7 +33,7 @@
 
 - [美国云居民系列](series/american-cloud-resident.md)：13 个视频
 - [英国 Giffgaff 保号系列](series/giffgaff.md)：11 个视频
-- [基础软件与效率工具](series/software-and-tools.md)：25 个视频
+- [基础软件与效率工具](series/software-and-tools.md)：26 个视频
 - [Claude Code 小白课程](series/claude-code-course.md)：4 个视频
 - [AI 产品与技术](series/ai-products-and-technology.md)：54 个视频
 - [出海手机号](series/overseas-mobile.md)：31 个视频
@@ -43,6 +43,7 @@
 
 ## 最近更新
 
+- [国产手机装谷歌三件套全攻略：小米OPPOvivo荣耀免Root直开，鸿蒙microG与纯血鸿蒙容器方案](articles/mobile-oppovivo-root-microg.md)：目前现实方案只有两种：主力是在华为应用市场安装官方兼容容器「出境易」（内置 microG，可直接装 YouTube、Google Maps、Telegram 等海外应用）并配合「卓易通」运行部分安卓软件，但容器耗电略高且非白名单应用易闪退；轻度需求则直接用系统浏览器打开 Gmail、翻译或网页版 AI 工具更省电稳定。
 - [美国实体手机号神卡Tello！5美元/月长期保号，eSIM+WiFi通话保姆级教程](articles/mobile-card-tello-5-esim-wifi-step-by-tutorial.md)：Tello 美国手机卡与 eSIM 配置教程：介绍套餐选择、注册购买、安装激活和 WiFi Calling 设置，以及长期保号与短信收发的注意事项。
 - [推荐几个折腾常用的检查IP各种属性的网站，包括检测住宅IP、检查延迟、路由信息、伪装检测等](articles/ip-check-dns.md)：推荐常用的IP检查工具网站，支持检测住宅IP、延迟、路由信息、伪装、风险值等多种属性，帮助您全面分析IP情况。
 - [做 YouTube 的第一年，我不仅领到了低保，还用 AI 打造了一条自动化生产线！](articles/youtube-ai.md)：从第一篇教程开始 如果你也想开始做 YouTube。
@@ -72,7 +73,6 @@
 - [InstaBox 邀请码，谁需要等、等多久、没收到先查什么](articles/instabox-invite-code-wait-check-usage.md)：InstaBox 目前是邀请制内测，用 Google 账号登录后，有人直接进去，有人要等邀请码。本文讲这两种情况的区别、等待的几种说法、没收到时的排查顺序，以及拿到邀请后怎么用、有哪些现成的命令行、SDK 和 GitHub 项目可以接上去，不发码，不卖码，不承诺一定能拿到。
 - [AI 歌舞与漫剧发布前先过一遍：肖像、歌曲与平台规则的避坑清单](articles/ai-video-copyright-portrait-checklist.md)：AI 歌舞 MV 与漫剧发布前，按肖像授权、歌曲版权与平台规则三条线自查：没有授权就不要用真实名人形象与热门歌曲做商业发布，优先原创角色与已授权音乐。
 - [Clash配置文件详解｜从零搞懂DNS、策略组、分流规则附实战](articles/clash-config-detail-dns.md)：逐项解析 Clash 配置文件中的 mixed-port、mode、DNS、策略组和分流规则，并结合示例说明常见配置错误与验证方法。
-- [Clash 配好之后先别急着换节点：测速、分流与 DNS 泄漏的三步验证清单](articles/clash-post-config-verification-checklist.md)：Clash 配置完成后，用测速、分流与 DNS 泄漏三步先定位问题在节点、规则还是 DNS，再决定换节点还是改配置，避免反复换节点却没解决配置问题。
 
 ## 使用说明
 

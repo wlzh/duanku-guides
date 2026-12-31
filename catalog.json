@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "sourceUpdatedAt": "2026-12-29T13:52:00.000Z",
+  "sourceUpdatedAt": "2026-12-31T11:15:14.000Z",
   "source": "https://869hr.uk",
   "channels": [
     {
@@ -39,7 +39,7 @@
       "url": "https://869hr.uk/atom.xml"
     }
   ],
-  "count": 266,
+  "count": 267,
   "youtubeChannel": {
     "channelId": "UCTV6P0kK8rx6UlEjOJF-poA",
     "title": "短裤AI分享",
@@ -106,8 +106,9 @@
       "blogUrl": "https://869hr.uk/series/software-and-tools/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/series/software-and-tools.md",
       "resourceUrl": "https://doc.869hr.uk/tools/",
-      "itemCount": 25,
+      "itemCount": 26,
       "videoIds": [
+        "uTgYf21NINk",
         "0h-HkVaC6sE",
         "IPur8Vtnws0",
         "BCvrORLXVCQ",
@@ -4736,6 +4737,33 @@
       "blogUrl": "https://869hr.uk/2026/tech/mobile-ios-shadowrocket-step-by-tutorial/",
       "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/mobile-ios-shadowrocket-step-by-tutorial.md",
       "videoUrl": "https://www.youtube.com/watch?v=aQdeFAPeVM8"
+    },
+    {
+      "id": "mobile-oppovivo-root-microg",
+      "title": "国产手机装谷歌三件套全攻略：小米OPPOvivo荣耀免Root直开，鸿蒙microG与纯血鸿蒙容器方案",
+      "description": "目前现实方案只有两种：主力是在华为应用市场安装官方兼容容器「出境易」（内置 microG，可直接装 YouTube、Google Maps、Telegram 等海外应用）并配合「卓易通」运行部分安卓软件，但容器耗电略高且非白名单应用易闪退；轻度需求则直接用系统浏览器打开 Gmail、翻译或网页版 AI 工具更省电稳定。",
+      "category": [
+        "技术"
+      ],
+      "tags": [
+        "国产手机",
+        "谷歌三件套",
+        "Google Play服务",
+        "GMS安装",
+        "谷歌服务框架"
+      ],
+      "topics": [
+        "tech",
+        "ai"
+      ],
+      "playlistIds": [
+        "PLpBi3Wpk7OYj6r0d5AhVJXVwwA_Y0AZiu"
+      ],
+      "publishedAt": "2026-12-31T11:15:14.000Z",
+      "updatedAt": "2026-12-31T11:15:14.000Z",
+      "blogUrl": "https://869hr.uk/2026/tech/mobile-oppovivo-root-microg/",
+      "githubUrl": "https://github.com/wlzh/duanku-guides/blob/main/articles/mobile-oppovivo-root-microg.md",
+      "videoUrl": "https://www.youtube.com/watch?v=uTgYf21NINk"
     },
     {
       "id": "mobile-talkatone-register-virtual-tutorial",
